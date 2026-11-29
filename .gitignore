@@ -1,0 +1,5 @@
+# Build output and large downloaded source images
+build/iso/
+*.iso
+*.iso.*
+*.log

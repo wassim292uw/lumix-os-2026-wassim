@@ -1,0 +1,41 @@
+# Gaming, development, creative, and everyday applications.
+# Keep this list to packages available from the enabled Ubuntu/Kubuntu archives.
+# Large games and proprietary software are installed by users through Discover.
+
+# Gaming and graphics
+linux-generic-hwe-24.04
+mesa-vulkan-drivers
+libvulkan1
+vulkan-tools
+gamemode
+mangohud
+wine
+
+# App store and distribution
+flatpak
+plasma-discover
+plasma-discover-backend-flatpak
+
+# Development
+build-essential
+git
+curl
+wget
+python3
+python3-pip
+python3-venv
+nodejs
+npm
+neovim
+
+# Creative and media
+obs-studio
+kdenlive
+gimp
+krita
+blender
+audacity
+vlc
+
+# Everyday tools
+firefox
